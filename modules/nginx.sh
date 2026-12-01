@@ -234,7 +234,9 @@ server {
 server {
     listen [::]:443 ssl ipv6only=off reuseport;
     listen [::]:443 quic reuseport ipv6only=off;
+
     http2 on;
+    http3 on;
     server_name $DOMAIN;
 
     include /etc/nginx/snippets/ssl.conf;

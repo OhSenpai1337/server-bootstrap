@@ -81,7 +81,7 @@ vless_stream = {
     "xhttpSettings": {
       "path": vless_ws_path,
       "host": domain,
-      "mode": "stream-one",
+      "mode": "stream-up",
       "xPaddingBytes": "100-1000",
       "xPaddingObfsMode": False,
       "xPaddingKey": "",
