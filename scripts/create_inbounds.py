@@ -81,7 +81,7 @@ vless_stream = {
     "xhttpSettings": {
       "path": vless_ws_path,
       "host": domain,
-      "mode": "stream-up",
+      "mode": "stream-one",
       "xPaddingBytes": "100-1000",
       "xPaddingObfsMode": False,
       "xPaddingKey": "",
@@ -106,15 +106,7 @@ vless_stream = {
       "scMinPostsIntervalMs": "",
       "uplinkChunkSize": 0,
       "noGRPCHeader": False,
-      "xmux": {
-        "maxConcurrency": "16-32",
-        "maxConnections": "",
-        "cMaxReuseTimes": 0,
-        "hMaxRequestTimes": "600-900",
-        "hMaxReusableSecs": "1800-3000",
-        "hKeepAlivePeriod": 0
-      },
-      "enableXmux": True
+      "enableXmux": False
     },
     "security": "none",
     "sockopt": {
